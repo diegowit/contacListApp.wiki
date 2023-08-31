@@ -1,4 +1,4 @@
-## The Contact Management System boasts the following features:
+## The Contact Management System have the following features:
 
 - Add Contacts:  - Easily add new contacts with details such as first name, last name, phone number, and email address.
 
