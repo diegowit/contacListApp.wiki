@@ -1,0 +1,1 @@
+The Contact Management System is a Java application that simplifies contact management for users. The system offers functionalities such as adding, updating, deleting, and organizing contacts. It also supports grouping contacts and tagging them with keywords for better organization and search.
